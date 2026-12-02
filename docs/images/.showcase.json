@@ -1,0 +1,88 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Offline simple-git evidence checker for CVE-2026-102826. Git configuration and package evidence. Standalone Python; JSON/CSV/HTML reports; no exploit payloads.",
+   "icon_sha256": "b87f352f3f65cacce15fc42115a04c7888143f98aed9d966fed680bc0793266f",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": null,
+   "owner": "CompleteTech-Security",
+   "repo": "simple-git-rce-check",
+   "topics": [
+    "cli",
+    "cve-2026-102826",
+    "evidence-based",
+    "html-report",
+    "offline",
+    "python",
+    "security",
+    "security-audit",
+    "security-tools",
+    "simple-git"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/card.svg",
+   "record:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "33e7ffbf62633d2675c24fec8d448cb243a4834a4b2037b68f0fa321d6e354f8"
+   },
+   "docs/images/banner.png": {
+    "sha256": "f21223dbf0a24c0b7cc6a2451146b798398f953c68337932d0d3345e122b9ae5"
+   },
+   "docs/images/card.svg": {
+    "sha256": "53f33e32769d71f7b02a8e1328f0ee2c133f2c663cb038177eebec9b5cf535a9"
+   },
+   "docs/images/report-light.png": {
+    "sha256": "8618f5a1333a6ab25c9163e0317ab7908ddf01c06f3b64a1d7d9450a50a3b43f"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "card.svg": {
+   "bytes": 24883,
+   "fingerprint": "ed06086f3ca8305ff43a943106927c4d133784d2f57e0e7e5ffd1ad6ea06002a",
+   "repository_id": 1431648658,
+   "sha256": "53f33e32769d71f7b02a8e1328f0ee2c133f2c663cb038177eebec9b5cf535a9",
+   "staged_description": {
+    "live_description_sha256": "48b8b9cc75654d9580394a9e62fdbd940b563f3b049e539c06bb481a95a98c64",
+    "sha256": "713fb745be2c53cf130fa0b1abc87817ffba1e8c5f082876911322df0ff4186a",
+    "text": "Check reported simple-git evidence for CVE-2026-102826 with the CompleteTech LLC checker."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "7f7ccb90ff1583d3bb33601da72777ee740baff13906334c3dbb06820b509a36",
+  "first_run_at": "2026-12-02T08:39:24Z",
+  "last_changed_at": "2026-12-02T08:39:24Z",
+  "last_run_at": "2026-12-02T08:39:24Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/report-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/simple-git-rce-check",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
