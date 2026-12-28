@@ -1,0 +1,151 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Check simple-git versions for CVE-2026-102826 (config include injection) offline, with CompleteTech LLC reports.",
+   "icon_sha256": "64fb17b6f3ff0a64f4548139bbce235d8c6331fba5f68b109e74c43a52bf3f66",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": "82e6a00ef70520baf35e9338b79ff5f5c4c06bde7872947f6ed281fbf9577475",
+   "owner": "CompleteTech-Security",
+   "repo": "simple-git-rce-check",
+   "topics": [
+    "cli",
+    "cve-2026-102826",
+    "evidence-based",
+    "html-report",
+    "offline",
+    "python",
+    "security",
+    "security-audit",
+    "security-tools",
+    "simple-git"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "7c794b8f012f96703a204fb2397a682fb10a0f1a5010f69fe9fe7ff645000cb3"
+   },
+   "docs/images/banner.png": {
+    "sha256": "d6e7e0b8ea857e7f47f5c2db02df4673f577a7536ece144e5b0295a0340d6daa"
+   },
+   "docs/images/card.svg": {
+    "sha256": "006e086bd5d66dc327d7c982ca01948c01706588c0f038cd148461910068fa61"
+   },
+   "docs/images/report-light.png": {
+    "sha256": "8618f5a1333a6ab25c9163e0317ab7908ddf01c06f3b64a1d7d9450a50a3b43f"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "903d8d35a2ca736571cbc45b63b14c3ddc308d59a893066cac4751f415f9d170",
+ "inputs": {
+  "description": "Check simple-git versions for CVE-2026-102826 (config include injection) offline, with CompleteTech LLC reports.",
+  "icon_sha256": "64fb17b6f3ff0a64f4548139bbce235d8c6331fba5f68b109e74c43a52bf3f66",
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "override_sha256": "82e6a00ef70520baf35e9338b79ff5f5c4c06bde7872947f6ed281fbf9577475",
+  "owner": "CompleteTech-Security",
+  "repo": "simple-git-rce-check",
+  "topics": [
+   "cli",
+   "cve-2026-102826",
+   "evidence-based",
+   "html-report",
+   "offline",
+   "python",
+   "security",
+   "security-audit",
+   "security-tools",
+   "simple-git"
+  ],
+  "type": "security-check",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 122737,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.6,
+      149.6,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Fixed in 4.0.0"
+    },
+    {
+     "box": [
+      681.6,
+      241.6,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      789.7,
+      241.6,
+      254.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "AGPL-3.0 or commercial"
+    }
+   ],
+   "fingerprint": "903d8d35a2ca736571cbc45b63b14c3ddc308d59a893066cac4751f415f9d170",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1431648658,
+   "scale": 2,
+   "sha256": "d6e7e0b8ea857e7f47f5c2db02df4673f577a7536ece144e5b0295a0340d6daa"
+  },
+  "card.svg": {
+   "bytes": 25361,
+   "fingerprint": "903d8d35a2ca736571cbc45b63b14c3ddc308d59a893066cac4751f415f9d170",
+   "repository_id": 1431648658,
+   "sha256": "006e086bd5d66dc327d7c982ca01948c01706588c0f038cd148461910068fa61"
+  }
+ },
+ "provenance": {
+  "fingerprint": "903d8d35a2ca736571cbc45b63b14c3ddc308d59a893066cac4751f415f9d170",
+  "first_run_at": "2026-12-28T23:03:24Z",
+  "last_changed_at": "2026-12-28T23:03:24Z",
+  "last_run_at": "2026-12-28T23:03:24Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/report-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/simple-git-rce-check",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

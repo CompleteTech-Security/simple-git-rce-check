@@ -1,0 +1,5 @@
+for: CompleteTech-Security/simple-git-rce-check
+subtitle: Command injection through Git configuration includes
+chips:
+  key:
+  - Fixed in 4.0.0
